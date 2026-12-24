@@ -1,0 +1,17 @@
+# 05-rag-and-data/database_agents.ipynb
+# This notebook contains a legacy langchain==0.2.16 install cell as well as
+# later unpinned upgrade cells. This file intentionally does not pin a version;
+# use a dedicated environment and follow one consistent setup path.
+openai
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+faiss-cpu
+rank-bm25
+tiktoken
+pypdf
+python-docx
+groq
+langchain-groq
+langgraph

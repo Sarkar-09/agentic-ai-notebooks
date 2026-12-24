@@ -1,0 +1,6 @@
+# Base environment for opening and running Jupyter notebooks locally.
+# Install notebook-specific packages from the files in ./requirements/.
+# Do NOT install every topic file into the same environment: framework
+# versions may conflict, especially across LangChain generations and agents.
+jupyterlab>=4,<5
+ipykernel>=6,<7

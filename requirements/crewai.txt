@@ -1,0 +1,9 @@
+# 04-multi-agent-frameworks/crewai_multi_agent.ipynb
+# Keep CrewAI in its own virtual environment.
+crewai
+crewai-tools
+litellm
+langchain
+langchain-community
+ddgs
+wikipedia

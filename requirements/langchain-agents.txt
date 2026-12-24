@@ -1,0 +1,11 @@
+# 02-langchain-agents
+langchain
+langchain-core
+langchain-classic
+langchain-groq
+groq
+langchain-community
+langchain-experimental
+ddgs
+wikipedia
+numexpr

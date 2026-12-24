@@ -1,0 +1,15 @@
+# 05-rag-and-data/multi_step_rag.ipynb
+openai
+langchain
+langchain-openai
+langchain-community
+langchain-groq
+groq
+langgraph
+faiss-cpu
+rank-bm25
+tiktoken
+pypdf
+python-docx
+langchain-huggingface
+sentence-transformers

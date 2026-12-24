@@ -1,0 +1,7 @@
+# 01-foundations: intro_to_agentic_ai.ipynb, prompt_chaining.ipynb
+langgraph
+langchain
+langchain-groq
+groq
+langchain-classic
+langchain-openai

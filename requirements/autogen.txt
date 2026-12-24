@@ -1,0 +1,6 @@
+# 04-multi-agent-frameworks/autogen_multi_agent.ipynb
+# AutoGen's current modular packages; keep separate from legacy pyautogen.
+autogen-agentchat
+autogen-ext[openai]
+openai
+groq

@@ -1,0 +1,14 @@
+# 06-observability/tracing_agentops.ipynb
+langsmith
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+agentops
+pyautogen
+openai
+sentence-transformers
+langchain-huggingface
+groq
+langchain-groq
+langgraph

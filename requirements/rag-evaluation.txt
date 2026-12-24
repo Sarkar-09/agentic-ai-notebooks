@@ -1,0 +1,9 @@
+# 05-rag-and-data/rag_evaluation.ipynb
+ragas
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+datasets
+scikit-learn
+openai
