@@ -149,4 +149,5 @@ The notebooks are independent demonstrations rather than a single installable Py
 
 ## License
 
-No license is currently specified. Unless a license is added, standard copyright applies; others should not assume they have permission to reuse or redistribute the code.
+This repository is licensed under the MIT License.
+You are free to use, modify, and distribute the code, subject to the terms and conditions of the MIT License.
